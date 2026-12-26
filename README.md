@@ -10,7 +10,7 @@ History searches transaction notes and filters by account, category and date ran
 
 ## Flutter web release
 
-The Flutter web client uses the production Burnrate backend. Build and deploy it from this directory with Flutter and Wrangler.
+The Flutter web client uses the production Burnrate backend. Cloudflare builds and publishes every push to `main` with `scripts/build-web.sh`. To do it by hand, use Flutter and Wrangler.
 
 ```sh
 flutter build web --dart-define=BURNRATE_BACKEND_URL=https://burnrate.baniamin.com
