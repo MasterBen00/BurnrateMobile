@@ -283,3 +283,7 @@ Get-Process | Where-Object { $_.ProcessName -match 'dart|dartvm|java|gradle' } |
 ```
 
 This may stop active Flutter run/build sessions.
+
+## Licence
+
+The code is open source under the [MIT licence](LICENSE).
